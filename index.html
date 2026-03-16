@@ -1,0 +1,311 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Nova Agentic | Autonomous Intelligence, Ignited</title>
+    <meta name="description"
+        content="$10M/year AI Automation Agency building autonomous agents, chatbots, and SaaS for enterprise/SMB across healthcare, manufacturing, and fintech.">
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans:wght@400;500&family=Inter:ital,wght@0,600;0,800;1,600;1,800&family=JetBrains+Mono:wght@400;700&display=swap"
+        rel="stylesheet">
+    <link rel="stylesheet" href="styles.css">
+</head>
+
+<body>
+    <!-- Background Particle Canvas -->
+    <canvas id="particle-canvas"></canvas>
+
+    <!-- Navigation -->
+    <nav class="navbar">
+        <div class="container nav-container">
+            <a href="#" class="logo">
+                <div class="logo-mark" id="logo-node">
+                    <div class="central-node"></div>
+                    <div class="orbit-path">
+                        <div class="agent-particle"></div>
+                    </div>
+                </div>
+                <div class="wordmark">
+                    <span class="nova">Nova</span><span class="agentic">Agentic</span>
+                </div>
+            </a>
+            <div class="nav-links">
+                <a href="#platform">Platform</a>
+                <a href="#solutions">Solutions</a>
+                <a href="#about">About</a>
+                <a href="#contact" class="btn btn-primary">Deploy Agents</a>
+            </div>
+            <div class="mobile-menu-btn">
+                <span></span>
+                <span></span>
+                <span></span>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <header class="hero">
+        <div class="container hero-content">
+            <div class="hero-text">
+                <div class="badge">Autonomous Intelligence, Ignited <span class="glow-dot"></span></div>
+                <h1>The Future Operates <span class="text-gradient">Autonomously</span></h1>
+                <p class="subtitle">Deploy agents. Liberate teams. We build $10M/year autonomous systems for enterprise
+                    and SMBs. Deploy in days, not months.</p>
+                <div class="hero-actions">
+                    <a href="#contact" class="btn btn-primary btn-large">Start Building <svg width="20" height="20"
+                            viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+                            stroke-linecap="round" stroke-linejoin="round">
+                            <line x1="5" y1="12" x2="19" y2="12"></line>
+                            <polyline points="12 5 19 12 12 19"></polyline>
+                        </svg></a>
+                    <a href="#solutions" class="btn btn-secondary btn-large">Explore Verticals</a>
+                </div>
+                <!-- Agent Logs -->
+                <div class="agent-logs">
+                    <div class="log-header">
+                        <span class="dot red"></span>
+                        <span class="dot yellow"></span>
+                        <span class="dot green"></span>
+                        <span class="log-title">agent_node_01.log</span>
+                    </div>
+                    <div class="log-body" id="hero-logs">
+                        <div class="log-line"><span class="timestamp">[00:00:01]</span> <span class="info">INFO</span>
+                            Initializing primary core...</div>
+                        <div class="log-line"><span class="timestamp">[00:00:02]</span> <span
+                                class="success">SUCCESS</span> Swarm connection established.</div>
+                        <div class="log-line"><span class="timestamp">[00:00:03]</span> <span class="info">INFO</span>
+                            Awaiting task assignment...</div>
+                    </div>
+                </div>
+            </div>
+            <div class="hero-visual">
+                <div class="node-diagram">
+                    <div class="node n-center"></div>
+                    <div class="node n-1"></div>
+                    <div class="node n-2"></div>
+                    <div class="node n-3"></div>
+                    <div class="node n-4"></div>
+                    <div class="node n-5"></div>
+                    <!-- Connection lines -->
+                    <svg class="connections" xmlns="http://www.w3.org/2000/svg">
+                        <line x1="50%" y1="50%" x2="20%" y2="20%" />
+                        <line x1="50%" y1="50%" x2="80%" y2="30%" />
+                        <line x1="50%" y1="50%" x2="85%" y2="75%" />
+                        <line x1="50%" y1="50%" x2="15%" y2="80%" />
+                        <line x1="50%" y1="50%" x2="50%" y2="10%" />
+                    </svg>
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <!-- Scale Section -->
+    <section id="platform" class="scale-section">
+        <div class="container">
+            <div class="section-header">
+                <h2>Built for Scale. Engineered for Impact.</h2>
+                <p>From rapid SMB deployments to secure enterprise architectures.</p>
+            </div>
+            <div class="scale-grid">
+                <div class="scale-card enterprise-card">
+                    <div class="card-icon">
+                        <svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="var(--supernova-gold)"
+                            stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                            <path d="M12 2L2 7l10 5 10-5-10-5z"></path>
+                            <path d="M2 17l10 5 10-5"></path>
+                            <path d="M2 12l10 5 10-5"></path>
+                        </svg>
+                    </div>
+                    <h3>Enterprise Grade</h3>
+                    <p>ROI-focused, security-conscious deployments that integrate seamlessly into your existing
+                        infrastructure.</p>
+                    <ul class="feature-list">
+                        <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                <polyline points="20 6 9 17 4 12"></polyline>
+                            </svg> SOC2 Compliant AI Infrastructure</li>
+                        <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                <polyline points="20 6 9 17 4 12"></polyline>
+                            </svg> Custom LLM Firewalls</li>
+                        <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                <polyline points="20 6 9 17 4 12"></polyline>
+                            </svg> Dedicated Support Channels</li>
+                    </ul>
+                </div>
+                <div class="scale-card smb-card">
+                    <div class="card-icon">
+                        <svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="var(--agent-cyan)"
+                            stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                            <path d="M13 2L3 14h9l-1 8 10-12h-9l1-8z"></path>
+                        </svg>
+                    </div>
+                    <h3>SMB Agility</h3>
+                    <p>"Deploy in days, not months." Turnkey autonomous agents that act as a 10x multiplier for your
+                        team.</p>
+                    <ul class="feature-list">
+                        <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                <polyline points="20 6 9 17 4 12"></polyline>
+                            </svg> Pre-built Workflows</li>
+                        <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                <polyline points="20 6 9 17 4 12"></polyline>
+                            </svg> Rapid Integration Hooks</li>
+                        <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                <polyline points="20 6 9 17 4 12"></polyline>
+                            </svg> Transparent Pricing Models</li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Verticals Section -->
+    <section id="solutions" class="verticals-section">
+        <div class="container">
+            <div class="section-header center">
+                <h2>Vertical Expertise</h2>
+                <p>Specialized agent architectures for complex industries.</p>
+            </div>
+            <div class="verticals-grid">
+                <!-- Healthcare -->
+                <div class="vertical-card healthcare">
+                    <div class="vertical-bg"></div>
+                    <div class="vertical-content">
+                        <div class="v-icon">
+                            <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                                stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                                <path d="M22 12h-4l-3 9L9 3l-3 9H2"></path>
+                            </svg>
+                        </div>
+                        <h3>Healthcare</h3>
+                        <p>Secure patient augmentation and predictive diagnostics. HIPAA-compliant agent swarms that
+                            process medical data locally.</p>
+                    </div>
+                    <div class="v-accent"></div>
+                </div>
+                <!-- Manufacturing -->
+                <div class="vertical-card manufacturing">
+                    <div class="vertical-bg"></div>
+                    <div class="vertical-content">
+                        <div class="v-icon">
+                            <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                                stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                                <path d="M12 2v20M17 5H9.5a3.5 3.5 0 0 0 0 7h5a3.5 3.5 0 0 1 0 7H6"></path>
+                            </svg>
+                        </div>
+                        <h3>Manufacturing</h3>
+                        <p>Robotic coordination and supply chain optimization. Edge-deployed agents that minimize
+                            factory downtime.</p>
+                    </div>
+                    <div class="v-accent"></div>
+                </div>
+                <!-- Fintech -->
+                <div class="vertical-card fintech">
+                    <div class="vertical-bg"></div>
+                    <div class="vertical-content">
+                        <div class="v-icon">
+                            <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                                stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                                <rect x="2" y="4" width="20" height="16" rx="2"></rect>
+                                <line x1="2" y1="10" x2="22" y2="10"></line>
+                            </svg>
+                        </div>
+                        <h3>Fintech</h3>
+                        <p>Real-time compliance monitoring and automated trading bots. Microsecond-latency execution
+                            with built-in audit trails.</p>
+                    </div>
+                    <div class="v-accent"></div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- CTA Section -->
+    <section class="cta-section">
+        <div class="container cta-container">
+            <div class="cta-content">
+                <h2>Ready to ignite your infrastructure?</h2>
+                <p>Book a technical consultation with our engineering team.</p>
+                <div class="cta-buttons">
+                    <a href="#contact" class="btn btn-primary btn-large">Schedule Demo</a>
+                    <a href="#" class="btn btn-outline btn-large">View GitHub</a>
+                </div>
+            </div>
+            <div class="cta-visual">
+                <!-- Data stream visual -->
+                <div class="data-stream" id="data-stream-container">
+                    <!-- Dynamic lines added via JS -->
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <div class="container footer-grid">
+            <div class="footer-brand">
+                <a href="#" class="logo footer-logo">
+                    <div class="logo-mark small">
+                        <div class="central-node"></div>
+                        <div class="orbit-path">
+                            <div class="agent-particle"></div>
+                        </div>
+                    </div>
+                    <div class="wordmark">
+                        <span class="nova">Nova</span><span class="agentic">Agentic</span>
+                    </div>
+                </a>
+                <p>Igniting autonomous intelligence for the enterprise.</p>
+            </div>
+            <div class="footer-links">
+                <h4>Platform</h4>
+                <a href="#">Swarm Logic</a>
+                <a href="#">Security</a>
+                <a href="#">Integrations</a>
+                <a href="#">Pricing</a>
+            </div>
+            <div class="footer-links">
+                <h4>Company</h4>
+                <a href="#">About Us</a>
+                <a href="#">Careers</a>
+                <a href="#">Blog</a>
+                <a href="#">Contact</a>
+            </div>
+            <div class="footer-links">
+                <h4>Legal</h4>
+                <a href="#">Privacy Policy</a>
+                <a href="#">Terms of Service</a>
+                <a href="#">DPA</a>
+            </div>
+        </div>
+        <div class="container footer-bottom">
+            <p>&copy; 2026 Nova Agentic. All rights reserved.</p>
+            <div class="social-links">
+                <a href="#"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                        stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                        <path
+                            d="M23 3a10.9 10.9 0 0 1-3.14 1.53 4.48 4.48 0 0 0-7.86 3v1A10.66 10.66 0 0 1 3 4s-4 9 5 13a11.64 11.64 0 0 1-7 2c9 5 20 0 20-11.5a4.5 4.5 0 0 0-.08-.83A7.72 7.72 0 0 0 23 3z">
+                        </path>
+                    </svg></a>
+                <a href="#"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                        stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                        <path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-2-2 2 2 0 0 0-2 2v7h-4v-7a6 6 0 0 1 6-6z"></path>
+                        <rect x="2" y="9" width="4" height="12"></rect>
+                        <circle cx="4" cy="4" r="2"></circle>
+                    </svg></a>
+                <a href="#"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                        stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                        <path
+                            d="M9 19c-5 1.5-5-2.5-7-3m14 6v-3.87a3.37 3.37 0 0 0-.94-2.61c3.14-.35 6.44-1.54 6.44-7A5.44 5.44 0 0 0 20 4.77 5.07 5.07 0 0 0 19.91 1S18.73.65 16 2.48a13.38 13.38 0 0 0-7 0C6.27.65 5.09 1 5.09 1A5.07 5.07 0 0 0 5 4.77a5.44 5.44 0 0 0-1.5 3.78c0 5.42 3.3 6.61 6.44 7A3.37 3.37 0 0 0 9 18.13V22">
+                        </path>
+                    </svg></a>
+            </div>
+        </div>
+    </footer>
+    <script src="app.js"></script>
+</body>
+
+</html>
